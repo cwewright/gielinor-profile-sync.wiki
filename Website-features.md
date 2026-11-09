@@ -2,6 +2,8 @@
 
 [Get connected](Getting-started) · [Open the website](https://osrs.cwew.org/) · [Windows download and setup](https://osrs.cwew.org/#/sync)
 
+Personal profiles are free with Discord sign-in; no server membership is required. The shared Crew page is for the private Discord server. [Optional donations](https://paypal.me/cwew90) help cover hosting.
+
 ## Plan your next session
 
 - **Command Deck:** see your character, skills, quests, last known bank value, and suggested next goals. Choose a skill, target level, play style, and session length to compare training routes and save a personal checklist.

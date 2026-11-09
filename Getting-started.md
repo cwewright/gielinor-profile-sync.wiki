@@ -1,5 +1,7 @@
 Connect your RuneLite character to [Sailor’s Log](https://osrs.cwew.org/) with the Windows sync companion. You do not need a GitHub account or GitHub token.
 
+Sailor’s Log is free. Sign in with Discord; joining a server is not required for your personal profile. The shared **Crew** page is reserved for members of the private Discord server. Optional [donations](https://paypal.me/cwew90) help with hosting and do not unlock paid features.
+
 ## 1. Install the RuneLite plugin
 
 In **regular RuneLite**, open **Plugin Hub**, search for **Gielinor Profile Sync**, and install it. Log into your character and open your bank. The plugin saves the character data locally; you do not enter an upload key in RuneLite.
@@ -8,7 +10,7 @@ In **regular RuneLite**, open **Plugin Hub**, search for **Gielinor Profile Sync
 
 1. Open [Sailor’s Log](https://osrs.cwew.org/) and choose **Sign in with Discord**.
 2. On the first-time setup screen, find **Your Sailor’s Log Profile ID** and choose **Copy profile ID**. It starts with `p_`.
-3. Already connected? Open **Sync** to manage your PCs. Your personalized **Copy setup command** also contains your ID after `-ProfileId`.
+3. Already connected? Open **Sync** and choose **Copy profile ID**. The same page manages your PCs and device keys.
 
 The Profile ID belongs to your Sailor’s Log account. It is not your RuneScape name, Discord user ID, or Jagex account ID. Use the same Profile ID when connecting another PC to that account.
 
