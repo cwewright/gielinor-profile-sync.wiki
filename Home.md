@@ -4,6 +4,8 @@ Bring your RuneLite character data into compatible dashboards and planners. Inst
 
 ## Connect to Sailor’s Log
 
+[Explore the website features →](Website-features)
+
 The Windows sync companion connects your local export to [Sailor’s Log](https://osrs.cwew.org/). Its **Profile ID** and **device upload key** come from Sailor’s Log, not from RuneLite, Jagex, or GitHub.
 
 [Follow the setup guide: Profile ID, upload key, and Windows companion →](Getting-started)
