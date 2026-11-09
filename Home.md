@@ -4,7 +4,9 @@ Bring your RuneLite character data into compatible dashboards and planners. Inst
 
 ## Connect to Sailor’s Log
 
-[Explore the website features →](Website-features)
+[Take a visual tour of the website →](Website-features)
+
+![Your character, suggested quests, and a useful diary goal](https://raw.githubusercontent.com/wiki/cwewright/gielinor-profile-sync/images/command-deck-2026-11-09.jpg)
 
 The Windows sync companion connects your local export to [Sailor’s Log](https://osrs.cwew.org/). Its **Profile ID** and **device upload key** come from Sailor’s Log, not from RuneLite, Jagex, or GitHub.
 

@@ -6,12 +6,24 @@ Personal profiles are free with Discord sign-in; no server membership is require
 
 ## Plan your next session
 
+Your character, suggested adventures, and useful errands come together on the Command Deck.
+
+![Your RuneLite character alongside quest recommendations and a diary goal](https://raw.githubusercontent.com/wiki/cwewright/gielinor-profile-sync/images/command-deck-2026-11-09.jpg)
+
 - **Command Deck:** see your character, skills, quests, last known bank value, and suggested next goals. Choose a skill, target level, play style, and session length to compare training routes and save a personal checklist.
 - **Quests:** browse the quest journal, check tracked requirements and rewards, and build a private queue. Links lead to the relevant OSRS Wiki guide.
 - **Achievement Diaries:** see task counts, completed tiers, and claimed rewards separately. Find useful errands by region or skill. Individual task checkmarks are browser notes; aggregate exports never guess which tasks you completed.
 - **Slayer:** view the last exported assignment, remaining kills, assigned area, points, and streak. Review task locations and preparation. A manual assignment is available when no task has been observed; it remains a browser note.
 
 ## Put your supplies to work
+
+Find a recipe that fits your level and pantry, then plan the ingredients for your next batch.
+
+![Recipe browsing and cooked karambwan details in the Cookbook](https://raw.githubusercontent.com/wiki/cwewright/gielinor-profile-sync/images/cookbook-2026-11-09.jpg)
+
+Follow your supplies on the market desk and inspect their price and volume history.
+
+![A supply watchlist and yew log price history](https://raw.githubusercontent.com/wiki/cwewright/gielinor-profile-sync/images/market-2026-11-09.jpg)
 
 - **Money Making:** compare account-aware earning routes, inspect market prices and history, keep a watchlist, and research processing opportunities. Set your own trading budget. Prices are observations, not guaranteed offers, and bank value is kept separate from spendable coins.
 - **Cookbook:** find recipes by level, healing, training value, travel needs, or ingredients you have. Compare dishes, scale a batch or XP target, and see the full preparation chain and shopping list.
@@ -20,6 +32,10 @@ Personal profiles are free with Discord sign-in; no server membership is require
 - **Fleet:** review exported boats, fitted components, and last observed cargo, then compare compatible refits and materials. Boat details require the Sailing fleet plugin update; banked ship parts alone never prove that a component is installed.
 
 ## Explore and track progress
+
+The Atlas connects activities with places to visit and ways to get there.
+
+![The Gielinor Atlas with activity filters, bank destinations, and travel options](https://raw.githubusercontent.com/wiki/cwewright/gielinor-profile-sync/images/atlas-2026-11-09.jpg)
 
 - **Atlas:** find activity destinations, banks, facilities, and travel options on a world map. Build a suggested trip from a chosen start. The map does not track your live player location.
 - **Combat Achievements:** browse challenges and account-aware preparation plans, including suggested encounters and grouped trips. When individual completion or points are missing from your export, they remain unknown.
